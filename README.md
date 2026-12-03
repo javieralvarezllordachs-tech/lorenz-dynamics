@@ -1,4 +1,4 @@
-﻿# lorenz-dynamics
+# lorenz-dynamics
 
 Código de mi Trabajo de Fin de Grado (Grado en Física, Universidad Complutense de Madrid) sobre la predictibilidad del sistema de Lorenz.
 
@@ -27,3 +27,27 @@ Con Python 3.11, en la carpeta del repositorio:
     python codigo/rk4.py
 
 En Linux o macOS, el entorno se activa con `source .venv/bin/activate`.
+
+## Versión en MATLAB
+
+El código está en [`matlab/`](matlab/).
+
+![comparadorambosmetodos_1](matlab/figuras/comparadorambosmetodos_1.png)
+
+![comparadorambosmetodos_2](matlab/figuras/comparadorambosmetodos_2.png)
+
+![experimentogemelos_1](matlab/figuras/experimentogemelos_1.png)
+
+![experimentogemelos_2](matlab/figuras/experimentogemelos_2.png)
+
+![experimentogemelos_3](matlab/figuras/experimentogemelos_3.png)
+
+![experimentogemelosconODE45_1](matlab/figuras/experimentogemelosconODE45_1.png)
+
+![experimentogemelosconODE45_2](matlab/figuras/experimentogemelosconODE45_2.png)
+
+![experimentogemelosconODE45_3](matlab/figuras/experimentogemelosconODE45_3.png)
+
+![visualizaciontrayectoriaEULER_o_RK4_1](matlab/figuras/visualizaciontrayectoriaEULER_o_RK4_1.png)
+
+![visualizaciontrayectoriaEULER_o_RK4_2](matlab/figuras/visualizaciontrayectoriaEULER_o_RK4_2.png)
